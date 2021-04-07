@@ -10,6 +10,8 @@ Natural Products (NPs) are small bioactive molecules produced by living organism
 
 ![Diversity of Natural Products](https://science.sciencemag.org/content/sci/349/6246/1254766/F2.large.jpg)
 
+# Why study or search BGCs and NPs
+blah blah blah
 
 # References
 
