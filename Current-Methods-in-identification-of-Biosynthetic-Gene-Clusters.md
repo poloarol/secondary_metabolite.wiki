@@ -5,3 +5,11 @@ Identification of BGCs _in-vitro_, begins with the activation of said BGC using 
 
 
 # _In-silico_ identification of Biosynthetic Gene Clusters
+
+## Antibiotic and Secondary Metabolite Analysis Shell (antiSMASH)
+
+## DeepRiPP
+
+## DeepBGC
+
+# References
